@@ -17,9 +17,9 @@ and generate new shots with Seedance and Gemini Omni, all in one desktop app.</p
 
 | System | Installer |
 |---|---|
-| **macOS** (Apple silicon, M1 or later) | [`Photex.Studio-1.1.0.dmg`](https://github.com/photexnp/photex-studio-releases/releases/download/v1.1.0/Photex.Studio-1.1.0.dmg) |
-| **Windows** 10 / 11 | [`Photex.Studio-1.1.0.msi`](https://github.com/photexnp/photex-studio-releases/releases/download/v1.1.0/Photex.Studio-1.1.0.msi) |
-| **Ubuntu / Debian** (64-bit) | [`photex-studio_1.1.0_amd64.deb`](https://github.com/photexnp/photex-studio-releases/releases/download/v1.1.0/photex-studio_1.1.0_amd64.deb) |
+| **macOS** (Apple silicon, M1 or later) | [`Photex.Studio-1.2.0.dmg`](https://github.com/photexnp/photex-studio-releases/releases/download/v1.2.0/Photex.Studio-1.2.0.dmg) |
+| **Windows** 10 / 11 | [`Photex.Studio-1.2.0.msi`](https://github.com/photexnp/photex-studio-releases/releases/download/v1.2.0/Photex.Studio-1.2.0.msi) |
+| **Ubuntu / Debian** (64-bit) | [`photex-studio_1.2.0_amd64.deb`](https://github.com/photexnp/photex-studio-releases/releases/download/v1.2.0/photex-studio_1.2.0_amd64.deb) |
 
 Every version is listed on the [Releases page](https://github.com/photexnp/photex-studio-releases/releases).
 
@@ -34,7 +34,7 @@ for your user account and adds Start-menu and desktop shortcuts. Install FFmpeg 
 
 **Ubuntu / Debian:**
 ```bash
-sudo apt install ./photex-studio_1.1.0_amd64.deb
+sudo apt install ./photex-studio_1.2.0_amd64.deb
 ```
 This also installs FFmpeg. Photex Studio appears in your app menu under **Sound & Video**.
 
@@ -46,6 +46,7 @@ Java is built in, so you don't need to install it.
 - **AI assistant:** ask in plain words: *"remove the silences"*, *"add captions"*, *"make it vertical"*, *"give it a cinematic look"*. Works with Claude, Gemini, OpenAI, Ollama (cloud or local) and any OpenAI-compatible service.
 - **AI video generation:** Seedance (BytePlus ModelArk), Gemini Omni, fal.ai and Replicate.
 - **Stories with the same cast:** add photos of your people and places once (or grab a frame from the timeline), then write what happens, one line per clip. Each clip continues from the last, so you can build longer videos with the same characters.
+- **AI images:** create images from a prompt or edit photos ("make it sunset", "remove the car") with Google Nano Banana, Seedream or GPT Image.
 - **Effects:** brightness, contrast, saturation, hue, sepia, blur, vignette, black & white, mirror and fades, with one-click looks.
 - **Export:** H.264 MP4 with burned-in captions and an optional `.srt` file.
 
